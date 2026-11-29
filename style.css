@@ -391,3 +391,19 @@ h1::after {
   .section { padding: 60px 0; }
   .section h2 { padding-left: 14px; }
 }
+
+.drk-training-photo { max-width: 24rem; margin: 1rem 0 0; }
+.drk-training-photo img { display: block; width: 100%; height: auto; }
+.detail-page { max-width: 72ch; }
+.detail-page h1, .detail-title {
+  max-width: none;
+  font-size: clamp(2rem, 7vw, 4.5rem);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 620px) {
+  .nav { flex-wrap: wrap; gap: 8px; padding-block: 10px; }
+  .nav-links { flex-wrap: wrap; }
+  .hero h1 { overflow-wrap: anywhere; }
+  .section-head { grid-template-columns: minmax(0, 1fr); }
+  .section h2 { overflow-wrap: anywhere; }
+}
